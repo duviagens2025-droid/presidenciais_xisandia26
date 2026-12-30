@@ -1,1 +1,0 @@
-# presidenciais_xisandia26
